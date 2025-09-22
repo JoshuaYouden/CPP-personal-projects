@@ -39,7 +39,7 @@ public:
                 } else {
                     bool correctGuess = updateCurrentWord(guess);
                     if (correctGuess) {
-                        std << "Great guess!" << endl;
+                        cout << "Great guess!" << endl;
 
                         if (currentWord == secretWord) {
                             displayGameInfo();
@@ -167,4 +167,5 @@ int main() {
     game.play();
 
     return 0;
+
 }
